@@ -1,6 +1,6 @@
 # sfbuysse.github.io
  
-Personal website last updated 2/12/2026.
+Personal website last updated Dec. 2026.
 
 Template from: HTML5 UP
 Read Only by HTML5 UP
