@@ -1922,7 +1922,7 @@ input, select, textarea {
 				text-rendering: auto;
 				line-height: 1;
 				text-transform: none !important;
-				font-family: 'Font Awesome 7 Free';
+				font: var(--fa-font-regular);
 				font-weight: 900;
 			}
 
@@ -2398,7 +2398,7 @@ input, select, textarea {
 				text-rendering: auto;
 				line-height: 1;
 				text-transform: none !important;
-				font-family: 'Font Awesome 7 Free';
+				font: var(--fa-font-regular);
 				font-weight: 400;
 			}
 
@@ -3072,7 +3072,7 @@ input, select, textarea {
 						text-rendering: auto;
 						line-height: 1;
 						text-transform: none !important;
-						font-family: 'Font Awesome 7 Free';
+						font: var(--fa-font-regular);
 						font-weight: 900;
 					}
 
