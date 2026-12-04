@@ -1922,8 +1922,7 @@ input, select, textarea {
 				text-rendering: auto;
 				line-height: 1;
 				text-transform: none !important;
-				font-family: "Font Awesome 7 Free";
-				font: var(--fa-font-regular);
+				font-family: var(--fa-font-regular);
 				font-weight: 900;
 			}
 
@@ -2027,8 +2026,7 @@ input, select, textarea {
 			text-rendering: auto;
 			line-height: 1;
 			text-transform: none !important;
-			font-family: "Font Awesome 7 Free";
-			font: var(--fa-font-solid);
+			font-family: var(--fa-font-solid);
 			font-weight: 400;
 		}
 
@@ -2041,14 +2039,12 @@ input, select, textarea {
 		}
 
 		.icon.solid:before {
-			font-family: "Font Awesome 7 Free";
-			font: var(--fa-font-solid);
+			font-family: var(--fa-font-solid);
 			font-weight: 900;
 		}
 
 		.icon.brands:before {
-			font-family: "Font Awesome 7 Brands";
-			font: var(--fa-font-brands);
+			font-family: var(--fa-font-brands);
 		}
 
 /* Image */
@@ -2402,8 +2398,7 @@ input, select, textarea {
 				text-rendering: auto;
 				line-height: 1;
 				text-transform: none !important;
-				font-family: "Font Awesome 7 Free";
-				font: var(--fa-font-regular);
+				font-family: var(--fa-font-regular);
 				font-weight: 400;
 			}
 
@@ -3077,8 +3072,7 @@ input, select, textarea {
 						text-rendering: auto;
 						line-height: 1;
 						text-transform: none !important;
-						font-family: "Font Awesome 7 Free";
-						font: var(--fa-font-regular);
+						font-family: var(--fa-font-regular);
 						font-weight: 900;
 					}
 
