@@ -2039,11 +2039,12 @@ input, select, textarea {
 		}
 
 		.icon.solid:before {
+			font: var(--fa-font-solid);
 			font-weight: 900;
 		}
 
 		.icon.brands:before {
-			font: car(--fa-font-brands);
+			font: var(--fa-font-brands);
 		}
 
 /* Image */
