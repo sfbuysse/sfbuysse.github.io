@@ -2026,7 +2026,7 @@ input, select, textarea {
 			text-rendering: auto;
 			line-height: 1;
 			text-transform: none !important;
-			font-family: 'Font Awesome 7 Free';
+			font: var(--fa-font-solid);
 			font-weight: 400;
 		}
 
@@ -2043,7 +2043,7 @@ input, select, textarea {
 		}
 
 		.icon.brands:before {
-			font-family: 'Font Awesome 7 Brands';
+			font: car(--fa-font-brands);
 		}
 
 /* Image */
